@@ -1,8 +1,8 @@
-#Protox Game Engine
+# Protox Game Engine
 
 Initially, this game engine will be a dual application for the purpose of cloning the basics of the game, "Minecraft".
 
-##Current Features:
+## Current Features:
 -Ability to load textures 
 -MVP Matrix to transform model view to perspective view
 -Working Camera with manoeuvrability through keyboard and mouse input
@@ -11,13 +11,13 @@ Initially, this game engine will be a dual application for the purpose of clonin
 -Implemented materials, diffuse and specular map
 -Implemented iterating over different types of light sources and using their contribution for lighting 
 
-##Major Features (To Add):
+## Major Features (To Add):
 -Model(obj/fbx) loading
 
-##TODO List:
+## TODO List:
 -Editor "pause" state, to give access to the UI, by enabling the cursor
 
-###Libraries Used:
+### Libraries Used:
 -GLFW
 -Glad
 -GLM
