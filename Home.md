@@ -1,6 +1,6 @@
 # Protox Game Engine
 
-Initially, this game engine will be a dual application for the purpose of cloning the basics of the game, "Minecraft".
+Initially, this game engine will be a dual application for the purpose of cloning the basics of the game, "Minecraft". Based on ** OpenGL 3.0 ** and ** GLFW **
 
 ## Current Features:
 * Ability to load textures 
